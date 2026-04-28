@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fraud-detection-config
+data:
+  MODEL_DIR: "models"
+  LOG_LEVEL: "info"
+  THRESHOLD_OVERRIDE: ""
