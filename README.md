@@ -44,36 +44,23 @@ Production-ready система обнаружения мошеннически�
 ## 🖼️ Демонстрация
 
 ### EDA — Распределение фрода по часам
-<!-- Скриншот из ноутбука 01_EDA: гистограмма fraud rate по часам -->
-![EDA — Fraud Rate by Hour](screenshots/eda_fraud_by_hour.png)
+<img width="273" height="257" alt="image" src="https://github.com/user-attachments/assets/e07ae028-6048-41c9-ad60-37292c475cff" />
 
 ### Важность признаков (XGBoost Feature Importance)
-<!-- Скриншот из ноутбука 03_baseline: bar chart важности признаков -->
-![Feature Importance](screenshots/feature_importance.png)
+<img width="858" height="270" alt="image" src="https://github.com/user-attachments/assets/b263c48c-255a-40d3-a43e-9379180878da" />
 
 ### SHAP — Объяснение предсказания
-<!-- Скриншот из ноутбука 05_shap: summary plot или force plot -->
-![SHAP Summary](screenshots/shap_summary.png)
+<img width="768" height="583" alt="image" src="https://github.com/user-attachments/assets/2a7f7b3c-5c65-4070-9e1c-83c79eb9a547" />
 
 ### SHAP — Объяснение конкретной фродовой транзакции
-<!-- Скриншот из ноутбука 05_shap: force plot одной транзакции -->
-![SHAP Force Plot](screenshots/shap_force_plot.png)
+<img width="866" height="144" alt="image" src="https://github.com/user-attachments/assets/9f52e272-e10f-4e01-a201-7d492ade58f7" />
 
 ### FastAPI — Swagger UI
-<!-- Скриншот Swagger UI: http://localhost:8000/docs -->
-![API Swagger](screenshots/api_swagger.png)
-
-### FastAPI — Ответ /predict
-<!-- Скриншот ответа API в Swagger или Postman -->
-![API Predict](screenshots/api_predict_response.png)
-
-### MLflow — Эксперименты
-<!-- Скриншот MLflow UI: http://localhost:5000 -->
-![MLflow Experiments](screenshots/mlflow_experiments.png)
+<img width="926" height="851" alt="image" src="https://github.com/user-attachments/assets/cd749edb-7359-4955-b19f-62b687604f58" />
 
 ### Streamlit — Дашборд
-<!-- Скриншот Streamlit дашборда -->
-![Streamlit Dashboard](screenshots/streamlit_dashboard.png)
+<img width="932" height="947" alt="image" src="https://github.com/user-attachments/assets/0f2aafad-3871-4ab4-8239-785c607f6b26" />
+
 
 ---
 
